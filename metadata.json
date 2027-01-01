@@ -1,0 +1,6 @@
+{
+  "name": "MedVisor 3D",
+  "description": "Lector web de archivos médicos (DICOM, NIfTI, Analyze, MINC, TIFF, PNG y JPG) con reconstrucción multiplanar MPR, visualización 3D y herramientas de segmentación volumétrica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
